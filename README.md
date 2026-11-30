@@ -128,7 +128,7 @@ display-aligner/
 
 ## License
 
-A license has not yet been specified.
+Distributed under the [MIT License](LICENSE).
 
 ## Author
 
